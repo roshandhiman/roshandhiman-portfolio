@@ -34,7 +34,7 @@ export default function Contact() {
       icon: <Linkedin className="w-5 h-5" />,
       label: 'LinkedIn',
       value: 'Connect on LinkedIn',
-      href: 'https://linkedin.com',
+      href: 'www.linkedin.com/in/roshanpreet-singh-dhiman-2476b2387',
       color: 'cyan',
     },
   ];
